@@ -1,0 +1,51 @@
+{
+  "_readme": "Single source of truth for all MediCare test data. Used by seed-test-data.mjs and copied into TEST-DATA.md.",
+  "password": "Test@1234",
+  "superAdmin": { "email": "superadmin@medicare.com", "password": "McABicAD5Mu1#26" },
+  "staffUsers": [
+    { "name": "Arjun Admin",      "email": "admin@medicare.test",     "role": "ADMIN" },
+    { "name": "Anita Facility",   "email": "facility@medicare.test",  "role": "FACILITY_ADMIN" },
+    { "name": "Ramesh Reception", "email": "reception@medicare.test", "role": "RECEPTIONIST" },
+    { "name": "Bhavana Billing",  "email": "billing@medicare.test",   "role": "BILLING" },
+    { "name": "Farhan Finance",   "email": "finance@medicare.test",   "role": "FINANCE_MANAGER" }
+  ],
+  "doctorUsers": [
+    { "name": "Dr. Anil Sharma", "email": "doctor1@medicare.test", "role": "DOCTOR" },
+    { "name": "Dr. Priya Reddy", "email": "doctor2@medicare.test", "role": "DOCTOR" },
+    { "name": "Dr. Ravi Kumar",  "email": "doctor3@medicare.test", "role": "DOCTOR" },
+    { "name": "Dr. Sneha Rao",   "email": "doctor4@medicare.test", "role": "DOCTOR" }
+  ],
+  "patientsSelfRegister": [
+    { "name": "Rahul Verma", "email": "patient1@medicare.test" },
+    { "name": "Sita Devi",   "email": "patient2@medicare.test" }
+  ],
+  "patientsByReceptionist": [
+    { "name": "Kiran Patient", "email": "patient3@medicare.test" }
+  ],
+  "hospitals": [
+    { "name": "MediCare Heart Centre", "type": "Super-speciality Hospital", "address": "Plot 12, Benz Circle, MG Road", "area": "Benz Circle", "city": "Vijayawada", "state": "Andhra Pradesh", "pincode": "520010", "latitude": 16.4985, "longitude": 80.6525, "phone": "0866-2400100", "rating": 4.8, "emergency24x7": true, "openHours": "Open 24 hours", "specialties": "Cardiology,Orthopedics,General Medicine", "about": "24x7 cath lab, ICU and emergency cardiac response." },
+    { "name": "MediCare City Clinic", "type": "Clinic", "address": "4-21, Labbipet Main Road", "area": "Labbipet", "city": "Vijayawada", "state": "Andhra Pradesh", "pincode": "520010", "latitude": 16.5050, "longitude": 80.6440, "phone": "0866-2400200", "rating": 4.4, "emergency24x7": false, "openHours": "Mon-Sat 8:00 AM - 8:00 PM", "specialties": "Dermatology,Pediatrics", "about": "Neighbourhood clinic for skin and child health." },
+    { "name": "Sunrise Multispeciality Hospital", "type": "Multi-speciality Hospital", "address": "NH-16 Service Road, Gunadala", "area": "Gunadala", "city": "Vijayawada", "state": "Andhra Pradesh", "pincode": "520004", "latitude": 16.5340, "longitude": 80.6600, "phone": "0866-2400300", "rating": 4.6, "emergency24x7": true, "openHours": "Open 24 hours", "specialties": "General Medicine,Gastroenterology,Neurology", "about": "200-bed hospital with 24x7 emergency and diagnostics lab." }
+  ],
+  "doctors": [
+    { "name": "Dr. Anil Sharma", "email": "doctor1@medicare.test", "specialization": "Cardiology",  "qualification": "MD, DM Cardiology", "hospitalName": "MediCare Heart Centre", "phone": "9876500001", "consultationFee": 800, "onlineFee": 600, "consultationModes": "ONLINE,OFFLINE", "experienceYears": 18, "languages": "English, Hindi, Telugu", "about": "Interventional cardiologist." },
+    { "name": "Dr. Priya Reddy", "email": "doctor2@medicare.test", "specialization": "Dermatology", "qualification": "MD Dermatology",   "hospitalName": "MediCare City Clinic",  "phone": "9876500002", "consultationFee": 600, "onlineFee": 450, "consultationModes": "ONLINE,OFFLINE", "experienceYears": 11, "languages": "English, Telugu",        "about": "Acne, eczema and hair fall." },
+    { "name": "Dr. Ravi Kumar",  "email": "doctor3@medicare.test", "specialization": "Orthopedics", "qualification": "MS Orthopedics",   "hospitalName": "MediCare Heart Centre", "phone": "9876500003", "consultationFee": 700, "onlineFee": 500, "consultationModes": "ONLINE,OFFLINE", "experienceYears": 14, "languages": "English, Telugu, Hindi", "about": "Joint pain and fracture care." },
+    { "name": "Dr. Sneha Rao",   "email": "doctor4@medicare.test", "specialization": "Pediatrics",  "qualification": "MD Pediatrics",    "hospitalName": "MediCare City Clinic",  "phone": "9876500004", "consultationFee": 500, "onlineFee": 400, "consultationModes": "OFFLINE",        "experienceYears": 9,  "languages": "English, Telugu",        "about": "Child health and vaccination." }
+  ],
+  "slots": { "startTime": "09:00:00", "endTime": "12:00:00", "slotMinutes": 30, "weekdays": [1,2,3,4,5], "daysAhead": 13 },
+  "flow": {
+    "booking": { "consultationMode": "OFFLINE", "concern": "Chest pain on exertion", "notes": "First visit" },
+    "consultation": {
+      "diagnosis": "Mild hypertension",
+      "medicines": [
+        { "name": "Amlodipine", "dosage": "5 mg",   "frequency": "Once daily, morning", "duration": "30 days", "instructions": "After food" },
+        { "name": "Aspirin",    "dosage": "75 mg",  "frequency": "Once daily, night",   "duration": "30 days", "instructions": "After dinner" }
+      ],
+      "tests": "ECG, Lipid profile",
+      "advice": "Reduce salt, walk 30 minutes daily",
+      "followUpDate": "2026-12-28"
+    },
+    "payment": { "paymentStatus": "PAID", "paymentMethod": "UPI" }
+  }
+}

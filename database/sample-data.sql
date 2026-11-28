@@ -1,0 +1,3 @@
+-- Sample data is now loaded by the app itself, and only when you ask for it:
+--   set SEED_SAMPLE_DATA=true before starting doctor-service
+-- (fictional hospitals + doctors). A fresh install starts EMPTY on purpose.

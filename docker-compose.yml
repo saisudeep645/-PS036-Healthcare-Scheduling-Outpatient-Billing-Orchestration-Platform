@@ -1,0 +1,15 @@
+# Optional: PostgreSQL in Docker (creates the four databases automatically)
+services:
+  postgres:
+    image: postgres:16
+    container_name: medicare-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database/init-databases.sql:/docker-entrypoint-initdb.d/init.sql
+      - medicare-data:/var/lib/postgresql/data
+volumes:
+  medicare-data:

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+target/
+logs/
+.idea/
+.vscode/
+*.log
